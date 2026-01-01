@@ -1,0 +1,7 @@
+{
+  "name": "PlanPanda",
+  "description": "The cutest AI productivity assistant for your daily life. Created by Arijit Mahata.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
