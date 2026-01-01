@@ -1,7 +1,4 @@
 
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@^2.39.7';
-
-const supabaseUrl = 'https://gfbuncomxpnbsropdglk.supabase.co';
-const supabaseAnonKey = 'sb_publishable_nYexMvIBaJxh1tmsDz0suQ_a7xWZMku';
-
-export const supabase = createClient(supabaseUrl, supabaseAnonKey);
+// Supabase removed to ensure a clean local-first experience on Vercel.
+// All data is currently persisted via Zustand's localstorage middleware.
+export const supabase = null;
