@@ -2,9 +2,9 @@
 import React from 'react';
 import { useStore } from '../store/useStore';
 import PandaMascot from '../components/PandaMascot';
-// Fixed: Added missing Clock icon import from lucide-react
-import { ChevronRight, Zap, Target, Star, Clock } from 'lucide-react';
+import { ChevronRight, Zap, Star, Clock } from 'lucide-react';
 import HabitRing from '../components/HabitRing';
+import BambooDeals from '../components/BambooDeals';
 
 interface DashboardProps {
   onNavigate: (tab: string) => void;
@@ -101,6 +101,9 @@ const Dashboard: React.FC<DashboardProps> = ({ onNavigate }) => {
           <Clock size={80} />
         </div>
       </div>
+
+      {/* Bamboo Deals Sponsored Section */}
+      <BambooDeals />
     </div>
   );
 };

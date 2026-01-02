@@ -1,8 +1,9 @@
 
 import React, { useState } from 'react';
 import { useStore } from '../store/useStore';
-import { Plus, Flame, Award, Calendar } from 'lucide-react';
+import { Plus, Flame, Award } from 'lucide-react';
 import HabitRing from '../components/HabitRing';
+import BambooDeals from '../components/BambooDeals';
 
 const Habits: React.FC = () => {
   const { habits, addHabit, logHabit } = useStore();
@@ -83,6 +84,8 @@ const Habits: React.FC = () => {
           <Badge label="Focus Master" icon="🧘" unlocked={false} />
         </div>
       </section>
+
+      <BambooDeals />
     </div>
   );
 };

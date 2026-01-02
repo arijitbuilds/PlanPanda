@@ -3,7 +3,6 @@ import React from 'react';
 import { useStore } from '../store/useStore';
 import { 
   Palette, 
-  Bell, 
   Shield, 
   Download, 
   Info, 
@@ -14,6 +13,7 @@ import {
   Edit2
 } from 'lucide-react';
 import { ThemeType } from '../types';
+import BambooDeals from '../components/BambooDeals';
 
 interface SettingsProps {
   onNavigate: (tab: string) => void;
@@ -90,6 +90,9 @@ const Settings: React.FC<SettingsProps> = ({ onNavigate }) => {
           ))}
         </div>
       </section>
+
+      {/* Bamboo Deals Sponsored Section */}
+      <BambooDeals />
 
       {/* Local Data Management */}
       <div className="space-y-2">

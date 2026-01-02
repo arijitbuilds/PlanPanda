@@ -1,10 +1,10 @@
 
 import React, { useState } from 'react';
 import { useStore } from '../store/useStore';
-// Fixed: Added missing CheckSquare icon import from lucide-react
 import { Plus, CheckCircle2, Circle, Trash2, Mic, Sparkles, CheckSquare } from 'lucide-react';
 import { Priority } from '../types';
 import { getRoutineSuggestions } from '../services/gemini';
+import BambooDeals from '../components/BambooDeals';
 
 const Tasks: React.FC = () => {
   const { tasks, addTask, toggleTask, deleteTask } = useStore();
@@ -107,6 +107,8 @@ const Tasks: React.FC = () => {
           </div>
         )}
       </div>
+
+      <BambooDeals />
       
       {/* Voice Input Button FAB style */}
       <button className="fixed bottom-28 right-6 w-14 h-14 bg-white shadow-2xl rounded-full flex items-center justify-center text-blue-500 border-2 border-blue-50 animate-bounce transition-all hover:scale-110 active:scale-90">
